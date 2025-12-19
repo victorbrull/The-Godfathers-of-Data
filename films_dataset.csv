@@ -1,0 +1,155 @@
+Name,Director,Genre 1,Genre 2,Release year,Runtime (min),Personal rating (0-5),Actor 1,Actor 2,Actor 3
+The Dark Knight,Christopher Nolan,Action,Crime,2008,152,5,Christian Bale,Heath Ledger,Gary Oldman
+Goodfellas,Martin Scorsese,Crime,Drama,1990,146,5,Ray Liotta,Robert De Niro,Joe Pesci
+Seven,David Fincher,Crime,Thriller,1995,127,5,Brad Pitt,Morgan Freeman,Kevin Spacey
+The Grand Budapest Hotel,Wes Anderson,Comedy,Adventure,2014,99,"4,5",Ralph Fiennes,Adrien Brody,Williem Dafoe
+Once Upon a Time... In Hollywood,Quentin Tarantino,Comedy,Drama,2019,160,"4,5",Leonardo DiCaprio,Brad Pitt,Margot Robbie
+Fight Club,David Fincher,Thriller,Drama,1999,139,5,Edward Norton,Brad Pitt,Helena Bonham Carter
+Arrival,Denis Villeneuve,Sci-Fi,Drama,2016,116,5,Amy Adams,Jeremy Renner,Forest Whitaker
+Oppenheimer,Christopher Nolan,Biopic,Drama,2023,180,5,Cillian Murphy,Emily Blunt,Matt Damon
+The Godfather Part II,Francis Ford Coppola,Drama,Crime,1974,202,5,Al Pacino,Robert De Niro,Robert Duvall
+Mickey 17,Bong Joon Ho,Comedy,Sci-Fi,2025,137,"3,5",Robert Pattinson,Naomi Ackie,Mark Ruffalo
+The Batman,Matt Reeves,Crime,Action,2022,176,5,Robert Pattinson,Zoë Kravitz,Jeffrey Wright
+The Wolf of Wall Street,Martin Scorsese,Comedy,Drama,2013,180,5,Leonardo DiCaprio,Jonah Hill,Margot Robbie
+Zodiac,David Fincher,Crime,Mystery,2007,157,5,Jake Gyllenhaal,Mark Ruffalo,Robert Downey Jr.
+Heat,Michael Mann,Crime,Action,1995,170,"4,5",Al Pacino,Robert De Niro,Val Kilmer
+The Revenant,Alejandro G. Iñárritu,Adventure,Western,2015,157,4,Leonardo DiCaprio,Tom Hardy,Will Poulter
+Interstellar,Christopher Nolan,Sci-Fi,Drama,2014,169,5,Matthew McConaughey,Anne Hathaway,Jessica Chastain
+The Godfather,Francis Ford Coppola,Crime,Drama,1972,175,5,Marlon Brando,Al Pacino,Robert Duvall
+Django Unchained,Quentin Tarantino,Western,Drama,2012,165,"4,5",Jamie Foxx,Christoph Waltz,Leonardo DiCaprio
+Sinners,Ryan Coogler,Horror,Thriller,2025,138,"4,5",Michael B. Jordan,Hailee Steinfeld,Miles Caton
+Sorda,Eva Libertad,Drama,,2025,100,3,Miriam Garlo,Álvaro Cervantes,Elena Irureta
+Spider-Man: Across the Spider-Verse,Kemp Powers,Animation,Adventure,2023,140,"3,5",Shameik Moore,Hailee Steinfeld,Bryan Tyree Henry
+War Dogs,Todd Phillips,Drama,Comedy,2016,114,3,Miles Teller,Jonah Hill,Ana de Armas
+The Menu,Mark Mylod,Thriller,Horror,2022,107,"3,5",Anya Taylor-Joy,Ralph Fiennes,Nicholas Hoult
+2001: A Space Odyssey,Stanley Kubrick,Sci-Fi,Adventure,1968,149,"4,5",Keir Dullea,Gary Lockwood,Douglas Rain
+Alien,Ridley Scott,Horror,Sci-Fi,1979,117,"4,5",Sigourney Weaver,Tom Skerritt,Veronica Cartwright
+The Prestige,Christopher Nolan,Drama,Mystery,2006,130,"3,5",Hugh Jackman,Christian Bale,Michael Caine
+Memento,Christopher Nolan,Thriller,Mystery,2000,113,"4,5",Guy Pearce,Carrie-Anne Moss,Joe Pantoliano
+Inglourious Basterds,Quentin Tarantino,War,Drama,2009,153,5,Brad Pitt,Mélanie Laurent,Christoph Waltz
+Pulp Fiction,Quentin Tarantino,Comedy,Thriller,1994,154,"4,5",John Travolta,Samuel L. Jackson,Uma Thurman
+Batman Begins,Christopher Nolan,Action,Crime,2005,140,"4,5",Christian Bale,Liam Neeson,Michael Caine
+The Dark Knight Rises,Christopher Nolan,Action,Crime,2012,165,4,Christian Bale,Tom Hardy,Gary Oldman
+Raging Bull,Martin Scorsese,Drama,Sport,1980,129,"4,5",Robert De Niro,Joe Pesci,Cathy Moriarty
+Dunkirk,Christopher Nolan,War,Drama,2017,107,"4,5",Fionn Whitehead,Tom Hardy,Cillian Murphy
+Dune: Part Two,Denis Villeneuve,Sci-Fi,Adventure,2024,167,2,Timothée Chalamet,Zendaya,Javier Bardem
+Sirat,Oliver Laxe,Drama,Adventure,2025,114,"2,5",Sergi López,Bruno Núñez,Stefania Gadda
+Dune,Denis Villeneuve,Sci-Fi,Adventure,2021,155,"2,5",Timothée Chalamet,Oscar Isaac,Rebecca Ferguson
+Blade Runner 2049,Denis Villeneuve,Sci-Fi,Drama,2017,164,4,Ryan Gosling,Harrison Ford,Ana de Armas
+Cars,John Lasseter,Animation,Adventure,2006,117,5,Owen Wilson,Paul Newman,Bonnie Hunt
+The Zone of Interest,Jonathan Glazer,Drama,War,2023,105,2,Christian Friedel,Sandra Hüller,Johann Karthaus
+Memories of Murder,Bong Joon Ho,Crime,Thriller,2003,131,4,Song Kang-ho,Kim Sang-kyung,Kim Roi-ha
+Parasite,Bong Joon Ho,Thriller,Drama,2019,133,"4,5",Song Kang-ho,Lee Sun-kyung,Cho Yeo-jeong
+Inside Out 2,Kelsey Mann,Animation,Comedy,2024,97,"1,5",Amy Poehler,Maya Hawke,Kensington Tallman
+Blade Runner,Ridley Scott,Sci-Fi,Thriller,1982,118,"3,5",Harrison Ford,Rutger Hauer,Sean Young
+No Country for Old Men,Coen brothers,Thriller,Western,2007,122,4,Javier Bardem,Tommy Lee Jones,Josh Brolin
+Mission: Impossible – The Final Reckoning,Christopher McQuarrie,Action,Adventure,2025,170,4,Tom Cruise,Hayley Atwell,Simon Pegg
+Superman,James Gunn,Action,Sci-Fi,2025,130,3,David Corenswet,Rachel Brosnahan,Nicholas Hoult
+The Gorge,Scott Derrickson,Romance,Sci-Fi,2025,127,"3,5",Anya Taylor-Joy,Miles Teller,Sigourney Weaver
+Tenet,Christopher Nolan,Sci-Fi,Action,2020,150,4,John David Washington,Robert Pattinson,Michael Caine
+Inception,Christopher Nolan,Action,Sci-Fi,2010,148,5,Leonardo DiCaprio,Tom Hardy,Cillian Murphy
+Ballerina,Len Wiseman,Action,Thriller,2025,125,"3,5",Ana de Armas,Keanu Reeves,Ian McShane
+TLOTR: The Fellowship of the Ring,Peter Jackson,Fantasy,Adventure,2001,179,5,Elijah Wood,Ian McKellen,Viggo Mortensen
+Terminator 2: Judgment Day,James Cameron,Thriller,Sci-Fi,1991,137,5,Arnold Schwarzenegger,Linda Hamilton,Edward Furlong
+Conclave,Edward Berger,Drama,Thriller,2024,120,4,Ralph Fiennes,Stanley Tucci,John Lithgow
+Hogar,Pastor brothers,Thriller,Drama,2020,103,"3,5",Javier Gutiérrez,Mario Casas,Bruna Cusí
+Shutter Island,Martin Scorsese,Mystery,Thriller,2010,138,"4,5",Leonardo DiCaprio,Mark Ruffalo,Ben Kingsley
+Killers of the Flower Moon,Martin Scorsese,Crime,History,2023,206,"4,5",Leonardo DiCaprio,Robert De Niro,Lily Gladstone
+Catch Me If You Can,Steven Spielberg,Drama,Crime,2002,141,4,Leonardo DiCaprio,Tom Hanks,Amy Adams
+Baby Driver,Edgar Wright,Action,Crime,2017,113,5,Ansel Elgort,Kevin Spacey,Jamie Foxx
+The Irishman,Martin Scorsese,History,Drama,2019,209,"4,5",Robert De Niro,Al Pacino,Joe Pesci
+Thunderbolts*,Jake Schreier,Action,Sci-Fi,2025,127,2,Florence Pugh,Sebastian Stan,David Harbour
+Midsommar,Ari Aster,Horror,Mystery,2019,147,4,Florence Pugh,Jack Reynor,Will Poulter
+Black Swan,Darren Aronofsky,Thriller,Horror,2010,109,4,Natalie Portman,Mila Kunis,Vincent Cassel
+The Fall Guy,David Leitch,Action,Comedy,2024,127,2,Ryan Gosling,Emily Blunt,Aaron Taylor-Johnson
+A Quiet Place Part II,John Krasinski,Sci-Fi,Horror,2020,96,3,Emily Blunt,John Krasinski,Cillian Murphy
+Cocaine Bear,Elizabeth Banks,Comedy,Thriller,2023,95,"2,5",Keri Russell,Alden Ehrenreich,Ray Liotta
+Men in Black II,Barry Sonnenfeld,Sci-Fi,Comedy,2002,88,"3,5",Tommy Lee Jones,Will Smith,Lara Flynn Boyle
+Men in Black 3,Barry Sonnenfeld,Sci-Fi,Comedy,2012,106,"3,5",Tommy Lee Jones,Will Smith,Josh Brolin
+The Killer,David Fincher,Thriller,Crime,2023,118,4,Michael Fassbender,Tilda Swinton,Charles Parnell
+The Social Network,David Fincher,Drama,History,2010,121,"4,5",Jesse Eisenberg,Andrew Garfield,Justin Timberlake
+F1,Joseph Kosinski,Action,Drama,2025,156,4,Brad Pitt,Javier Bardem,Damson Idris
+Ocean's Eleven,Steven Soderbergh,Thriller,Crime,2001,116,4,George Clooney,Brad Pitt,Matt Damon
+Babylon,Damien Chazelle,Drama,Comedy,2022,189,"4,5",Margot Robbie,Brad Pitt,Diego Calva
+Mr. & Mrs. Smith,Doug Liman,Action,Comedy,2005,120,3,Brad Pitt,Angelina Jolie,Vince Vaughn
+Prisoners,Denis Villeneuve,Thriller,Drama,2013,153,5,Hugh Jackman,Jake Gyllenhaal,Paul Dano
+The Alto Knights,Barry Levinson,History,Crime,2025,122,3,Robert De Niro,Debra Messing,Cosmo Jarvis
+Joker,Todd Phillips,Thriller,Crime,2019,122,"4,5",Joaquin Phoenix,Robert De Niro,Zazie Beetz
+Gladiator,Ridley Scott,Action,Drama,2000,155,5,Rusell Crowe,Joaquin Phoenix,Connie Nielsen
+Mission: Impossible – Dead Reckoning,Christopher McQuarrie,Action,Adventure,2023,164,4,Tom Cruise,Hayley Atwell,Vanessa Kirby
+John Wick: Chapter 4,Chad Stahelski,Action,Thriller,2023,170,4,Keanu Reeves,Donnie Yen,Bill Skarsgård
+Rebel Moon – Part One: A Child of Fire,Zack Snyder,Sci-Fi,Adventure,2023,134,"2,5",Sofia Boutella,Michiel Huisman,Ed Skrein
+Rebel Moon – Part Two: The Scargiver,Zack Snyder,Sci-Fi,Adventure,2024,123,2,Sofia Boutella,Michiel Huisman,Ed Skrein
+The Flash,Andy Muschietti,Action,Sci-Fi,2023,144,"1,5",Ezra Miller,Sasha Calle,Michael Keaton
+La sociedad de la nieve,J.A. Bayona,History,Drama,2023,144,"4,5",Enzo Vogrincic,Agustín Pardella,Matías Recalt
+BlacKkKlansman,Spike Lee,Drama,History,2018,136,3,John David Washington,Adam Driver,Topher Grace
+Highest 2 Lowest,Spike Lee,Thriller,Drama,2025,133,"3,5",Denzel Washington,Jeffrey Wright,Ilfenesh Hadera
+Gladiator II,Ridley Scott,Drama,Action,2024,148,"2,5",Paul Mescal,Denzel Washington,Pedro Pascal
+Joker: Folie à Deux,Todd Phillips,Thriller,Crime,2024,138,"3,5",Joaquin Phoenix,Lady Gaga,Brendan Gleeson
+Avatar: The Way of Water,James Cameron,Fantasy,Adventure,2022,192,3,Sam Worthington,Zoe Saldaña,Sigourney Weaver
+American History X,Tony Kaye,Drama,Crime,1998,119,"4,5",Edward Norton,Edward Furlong,Beverly D'Angelo
+Up,Pete Docter,Adventure,Animation,2009,96,5,Ed Asner,Christopher Plummer,Jordan Nagai
+All Quiet on the Western Front,Edward Berger,History,War,2022,147,4,Felix Kammerer,Albrecht Schuch,Aaron Hilmer
+The Truman Show,Peter Weir,Comedy,Drama,1998,103,"4,5",Jim Carrey,Laura Linney,Noah Emmerich
+Bruce Almighty,Tom Shadyac,Comedy,Fantasy,2003,101,"3,5",Jim Carrey,Morgan Freeman,Jennifer Aniston
+The Man from Earth,Richard Schenkman,Sci-Fi,Drama,2007,87,"4,5",David Lee Smith,Tony Todd,John Billingsley
+Poor Things,Yorgos Lanthimos,Romance,Comedy,2023,141,"4,5",Emma Stone,Mark Ruffalo,Williem Dafoe
+Spider-Man,Sam Raimi,Action,Adventure,2002,121,4,Tobey Maguire,Williem Dafoe,Kirsten Dunst
+Spider-Man 2,Sam Raimi,Action,Adventure,2004,127,"4,5",Tobey Maguire,Kirsten Dunst,James Franco
+I am legend,Francis Lawrence,Thriller,Sci-Fi,2007,101,4,Will Smith,Alice Braga,Charlie Tahan
+Bad Boys: Ride or Die,Adil El Arbi,Comedy,Action,2024,115,"2,5",Will Smith,Martin Lawrence,Vanessa Hudgens
+Kingdom of the Planet of the Apes,Wes Ball,Adventure,Sci-Fi,2024,145,"3,5",Owen Teague,Freya Allan,Kevin Durand
+Wolfs,Jon Watts,Comedy,Action,2024,108,4,George Clooney,Brad Pitt,Austin Abrams
+Scarface,Brian De Palma,Action,Crime,1983,170,"4,5",Al Pacino,Steven Bauer,Michelle Pfeiffer
+TLOTR: The Two Towers,Peter Jackson,Fantasy,Adventure,2002,179,5,Elijah Wood,Ian McKellen,Viggo Mortensen
+One Battle After Another,Paul Thomas Anderson,Thriller,Comedy,2025,162,"4,5",Leonardo DiCaprio,Sean Penn,Benicio del Toro
+Venom: The Last Dance,Kelly Marcel,Action,Sci-Fi,2024,109,3,Tom Hardy,Chiwetel Ejiofor,Juno Temple
+Top Gun: Maverick,Joseph Kosinski,Action,Drama,2022,131,4,Tom Cruise,Val Kilmer,Miles Teller
+21,Robert Luketic,Drama,Crime,2008,123,3,Jim Sturgess,Kate Bosworth,Kevin Spacey
+Lucy,Luc Besson,Sci-Fi,Action,2014,89,3,Scarlett Johansson,Morgan Freeman,Choi Min-sik
+The Da Vinci Code,Ron Howard,Mystery,Thriller,2006,149,"3,5",Tom Hanks,Audrey Tautou,Ian McKellen
+Escape to Victory,John Huston,Drama,War,1981,116,"3,5",Sylvester Stallone,Michael Caine,Pelé
+Her,Spike Jonze,Romance,Drama,2013,126,"2,5",Joaquin Phoenix,Scarlett Johansson,Chris Pratt
+Deadpool and Wolverine,Shawn Levy,Comedy,Action,2024,128,"4,5",Ryan Reynolds,Hugh Jackman,Emma Corrin
+Mystic River,Clint Eastwood,Mystery,Crime,2003,138,"4,5",Sean Penn,Tim Robbins,Kevin Bacon
+The Brutalist,Brady Corbet,History,Drama,2024,215,4,Adrien Brody,Felicity Jones,Guy Pearce
+The Amateur,James Hawes,Thriller,Action,2025,123,3,Rami Malek,Laurence Fishburne,Holt McCallany
+Assassin's Creed,Justin Kurzel,Action,Adventure,2016,116,2,Michael Fassbender,Marion Cotillard,Jeremy Irons
+Men in Black: International,F. Gary Gray,Adventure,Comedy,2019,115,3,Chris Hemsworth,Tessa Thompson,Rebecca Ferguson
+Everything Everywhere All at Once,Daniel Scheinert,Sci-Fi,Adventure,2022,140,3,Michelle Yeoh,Stephanie Hsu,Ke Huy Quan
+Enemy,Denis Villeneuve,Mystery,Thriller,2013,91,4,Jake Gyllenhaal,Mélanie Laurent,Sarah Gadon
+The Big Short,Adam McKay,Drama,Comedy,2015,131,"3,5",Steve Carrell,Christian Bale,Ryan Gosling
+What Women Want,Nancy Meyers,Comedy,Romance,2000,127,"3,5",Mel Gibson,Helen Hunt,Marisa Tomei
+Mad Max: Fury Road,George Miller,Adventure,Action,2015,121,5,Tom Hardy,Charlize Theron,Nicholas Hoult
+Barbie,Greta Gerwig,Comedy,Adventure,2023,114,"3,5",Margot Robbie,Ryan Gosling,America Ferrera
+Spider-Man 3,Sam Raimi,Action,Adventure,2007,139,"3,5",Tobey Maguire,Kirsten Dunst,James Franco
+Don’t Look Up,Adam McKay,Sci-Fi,Comedy,2021,138,"3,5",Leonardo DiCaprio,Jennifer Lawrence,Meryl Streep
+The Silence of the Lambs,Jonathan Demme,Thriller,Horror,1991,119,5,Jodie Foster,Anthony Hopkins,Scott Glenn
+Highlander,Russell Mulcahy,Action,Fantasy,1986,116,3,Christopher Lambert,Roxanne Hart,Clancy Brown
+The Imitation Game,Morten Tyldum,Drama,History,2014,113,"4,5",Benedict Cumberbatch,Keira Knightley,Matthew Goode
+The Woman in Cabin 10,Simon Stone,Thriller,Crime,2025,95,3,Keira Knightley,Guy Pearce,David Ajala
+Schindler’s List,Steven Spielberg,History,Drama,1993,195,5,Liam Neeson,Ben Kingsley,Ralph Fiennes
+In the Heart of the Sea,Ron Howard,Adventure,Drama,2015,122,"2,5",Chris Hemsworth,Benjamin Walker,Cillian Murphy
+The Lost Bus,Paul Greengrass,Drama,Thriller,2025,130,"3,5",Matthew McConaughey,America Ferrera,Yul Vazquez
+Air,Ben Affleck,Drama,History,2023,111,4,Matt Damon,Ben Affleck,Jason Bateman
+Juror #2,Clint Eastwood,Drama,Thriller,2024,114,4,Nicholas Hoult,J.K. Simmons,Toni Collette
+Napoleon,Ridley Scott,Romance,War,2023,158,"3,5",Joaquin Phoenix,Vanessa Kirby,Tahar Rahim
+Carry-On,Jaume Collet-Serra,Action,Thriller,2024,120,3,Taron Egerton,Jason Bateman,Sofia Carson
+Furiosa: a Mad Max saga,George Miller,Action,Adventure,2024,149,4,Anya Taylor-Joy,Chris Hemsworth,Tom Burke
+A Clockwork Orange,Stanley Kubrick,Crime,Sci-Fi,1971,137,5,Malcolm McDowell,Patrick Magee,Carl Duering
+The Naked Gun,Akiva Schaffer,Comedy,Action,2025,85,3,Liam Neeson,Pamela Anderson,Danny Huston
+Dead Poets Society,Peter Weir,Drama,Romance,1989,130,"3,5",Robin Williams,Robert Sean Leonard,Ethan Hawke
+War of the Worlds,Steven Spielberg,Sci-Fi,Thriller,2005,117,"3,5",Tom Cruise,Dakota Fanning,Justin Chatwin
+Joy,Ben Taylor,Drama,,2024,115,"3,5",Bill Nighy,James Norton,Thomasin McKenzie
+Extraction,Sam Hargrave,Thriller,Action,2020,116,"2,5",Chris Hemsworth,Rudhraksh Jaiswal,David Harbour
+Leave the World Behind,Sam Esmail,Drama,Thriller,2023,140,3,Julia Roberts,Ethan Hawke,Mahershala Ali
+The Mummy,Alex Kurtzman,Action,Horror,2017,110,2,Tom Cruise,Annabelle Wallis,Sofia Boutella
+Lost Highway,David Linch,Thriller,Mystery,1997,134,"3,5",Patricia Arquette,Bill Pullman,Balthazar Getty
+The Thing,John Carpenter,Sci-Fi,Horror,1982,109,"4,5",Kurt Russell,Keith David,Wilford Brimley
+A House of Dynamite,Kathryn Bigelow,Thriller,War,2025,112,"3,5",Idris Elba,Rebecca Ferguson,Gabriel Basso
+The Substance,Coralie Fargeat,Horror,Drama,2024,141,4,Demi Moore,Margaret Qualley,Dennis Quaid
+Weapons,Zach Cregger,Horror,Mystery,2025,129,"3,5",Julia Garner,Josh Brolin,Alden Ehrenreich
+TLOTR: The Return of the King,Peter Jackson,Fantasy,Adventure,2003,201,5,Elijah Wood,Ian McKellen,Viggo Mortensen
+Frankenstein,Guillermo del Toro,Fantasy,Drama,2025,150,4,Oscar Isaac,Jacob Elordi,Christoph Waltz
+Jurassic World Rebirth,Gareth Edwards,Adventure,Sci-Fi,2025,134,2,Scarlett Johansson,Mahershala Ali,Jonathan Bailey
+Mulholland Drive,David Linch,Drama,Mystery,2001,147,"4,5",Naomi Watts,Laura Harring,Justin Theroux
